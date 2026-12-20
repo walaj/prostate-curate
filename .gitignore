@@ -1,0 +1,12 @@
+# Data never belongs in this repository; it lives in $PROSTATE_CURATE_DATA.
+*.gz
+*.tar
+*.tgz
+*.zip
+*.CEL
+*.h5
+*.h5ad
+*.rds
+*.RData
+.Rhistory
+.DS_Store
